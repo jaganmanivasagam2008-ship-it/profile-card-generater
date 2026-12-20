@@ -20,6 +20,10 @@ A beginner-friendly full-stack project using **Python, Flask, HTML, CSS, and Jav
 
 ## Setup and run
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/jaganmanivasagam2008-ship-it/profile-card-generater)
+
+Use the button to deploy the Flask app to your Render account. Approve the service creation in Render; it will provide the public `onrender.com` URL when the deployment is ready.
+
 ### Windows (PowerShell)
 
 ```powershell
